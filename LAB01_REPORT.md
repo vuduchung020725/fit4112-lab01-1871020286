@@ -1,7 +1,7 @@
 # FIT4112 – Lab 1: Báo cáo ngắn
 
-**Họ tên:** ... *(điền họ tên)*  
-**Lớp:** ... *(điền lớp)*  
+**Họ tên:** Vũ Đức Chung  
+**Lớp:** HTTT 18-01  
 **Mã sinh viên:** 1871020286  
 **Dữ liệu:** `transactions_demo.csv` (mặc định) và `online_retail.csv` (mở rộng)  
 **Link mã nguồn:** https://github.com/vuduchung020725/fit4112-lab01-1871020286
